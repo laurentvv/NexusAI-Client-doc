@@ -28,7 +28,7 @@ This practice leads to:
 
 **NexusAI-Client fixes this from the ground up:**
 
-- 🔄 **Dynamic Model Management & Auto-Rotation**: Automatic failover on HTTP 404/400 (deprecated models), HTTP 429 rate limits, and timeouts across models and providers.
+- 🔄 **Dynamic Model Management & Auto-Rotation**: Automatic failover on HTTP 404/410 (deprecated / end-of-life models), HTTP 429 rate limits, empty responses, and timeouts across models and providers.
 - 🪶 **Zero Heavyweight Dependencies**: Powered purely by `httpx` and `python-dotenv`.
 - ⚡ **Native Asynchronous & SSE Streaming**: Stream responses token-by-token in real time via `stream_text()` and `stream_chat()`.
 - 🔄 **Zero-Cost-First Smart Fallback**: Automatic progression from 100% Free Tiers (Gemini, Groq, Cerebras, Cohere, Nvidia, OpenRouter, OrcaRouter, Mistral) to Paid Backups (`AIGateway.auto_fallback()`).

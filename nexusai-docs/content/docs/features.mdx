@@ -293,7 +293,7 @@ For `analyze_image()`, the rotation automatically restricts itself to the 7 visi
 `gemini-3.5-flash-lite` ➔ `gemini-3.1-flash-lite` ➔ `gemini-3.7-flash` ➔ `gemini-3.6-flash` ➔ `gemini-3.5-flash` ➔ `gemini-2.5-flash-lite` ➔ `gemini-2.5-flash`.
 
 ### Stateful Cooldown & Zero Latency Penalty
-- **Automatic Cooldowns**: When a model returns `HTTP 429`, it is immediately placed in cooldown (`cooldown_seconds=60.0` by default). Deprecated/404 models are cooled down for 1 hour.
+- **Automatic Cooldowns**: When a model returns `HTTP 429`, it is immediately placed in cooldown (`cooldown_seconds=60.0` by default). Deprecated/404/410 models are cooled down for 1 hour; models returning empty content are cooled down for 5 minutes and skipped automatically.
 - **Zero Retrial Overhead**: Subsequent requests during the same process lifecycle instantly skip cooled-down models, routing directly to the first available operational model with **0ms penalty**.
 - **Real-Time Visibility**: Inspect live model statuses and cooldown timers with `get_account_info()`.
 

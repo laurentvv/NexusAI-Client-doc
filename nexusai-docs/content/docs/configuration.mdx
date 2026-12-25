@@ -49,7 +49,7 @@ from nexusai_client import AIGateway
 async with AIGateway(
     "groq",
     api_key="gsk_custom_key_here",
-    model="openai/gpt-oss-120b",
+    model="qwen/qwen3.8-27b",
     timeout=30.0,
 ) as client:
     res = await client.generate_text("Hello Groq!")
