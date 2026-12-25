@@ -14,7 +14,7 @@
     "@openrouter/ai-sdk-provider": "^3.1.0",
     "ai": "^7.1.20",
     "class-variance-authority": "^0.7.1",
-    "cnfast": "^0.1.0",
+    "cnfast": "^0.2.0",
     "flexsearch": "^0.8.212",
     "fumadocs-core": "^17.0.4",
     "fumadocs-mdx": "^16.1.6",

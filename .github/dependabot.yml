@@ -8,4 +8,10 @@ updates:
       minor-and-patch:
         update-types: ["minor", "patch"]
     open-pull-requests-limit: 5
+    ignore:
+      # eslint-config-next 16.5+ declares an optional peer on typescript >=4.8.4 <6.1.0,
+      # incompatible with this project's TypeScript 7.x (npm ERESOLVE, see PR #18).
+      # The project intentionally stays on TS 7; remove this rule once typescript-eslint
+      # supports TS 7 (or if the project downgrades TypeScript) — 2026-12-25.
+      - dependency-name: "eslint-config-next"
 
